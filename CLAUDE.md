@@ -23,8 +23,8 @@
 
 ## コマンド
 
-- **ローカル起動**: `ローカルサーバー起動.cmd`（または `server.ps1`）→ http://localhost:8123/
-- **スクレイパーの手動実行**: `python scraper/scrape.py`（カレントディレクトリに `status.json` を書き出す）
+- **ローカル起動**: `python3 -m http.server 8123` → http://localhost:8123/ （Windows では `ローカルサーバー起動.cmd` または `server.ps1`）
+- **スクレイパーの手動実行**: `python3 scraper/scrape.py`（カレントディレクトリに `status.json` を書き出す）
 - **ビルド／lint／テスト**: 該当コマンド無し。
 
 ## ディレクトリ構造
